@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Store</title>
+
+  <!-- ================= CSS / Fonts ================= -->
+  <!-- Bootstrap 4.6 CSS -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <!-- <link rel="stylesheet" href="css/style.css"> -->
+</head>
+<body>
+
+<!-- ================= HEADER / NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <a class="navbar-brand" href="#">ShopEase</a>
+
+  <!-- Mobile menu toggle button -->
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <!-- Navbar links -->
+  <div class="collapse navbar-collapse" id="navbarNav">
+    <ul class="navbar-nav ml-auto">
+      <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+      <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+      <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ================= ALERT ================= -->
+<!-- Inform users about promotions -->
+<div class="container mt-3">
+  <div class="alert alert-info alert-dismissible fade show text-center" role="alert">
+     Free shipping on orders over $50!
+    <button type="button" class="close" data-dismiss="alert">
+      <span>&times;</span>
+    </button>
+  </div>
+</div>
+
+<!-- ================= HERO SECTION ================= -->
+<section id="home" class="hero text-center text-white">
+  <div class="container">
+    <h1>Shop Smart, Live Better</h1>
+    <p>Your one-stop online store for quality products</p>
+    <a href="#products" class="btn btn-primary btn-lg shadow">Shop Now</a>
+  </div>
+</section>
+
+<!-- ================= PRODUCT SECTION ================= -->
+<section id="products" class="container my-5">
+  <h2 class="text-center mb-4">Featured Products</h2>
+
+  <div class="row">
+
+    <!-- Product Card 1 -->
+    <div class="col-md-3 col-sm-6 mb-4 d-flex">
+      <div class="card product-card w-100">
+        <img src="media/images/product1.webp" class="card-img-top" alt="Product 1">
+        <div class="card-body text-center">
+          <h5 class="card-title">Product One</h5>
+          <p class="card-text">High quality product for daily use.</p>
+          <a href="#" class="btn btn-outline-primary">Shop Now</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Card 2 -->
+    <div class="col-md-3 col-sm-6 mb-4 d-flex">
+      <div class="card product-card w-100">
+        <img src="media/images/product2.webp" class="card-img-top" alt="Product 2">
+        <div class="card-body text-center">
+          <span class="badge badge-success mb-2">Best Seller</span>
+          <h5 class="card-title">Product Two</h5>
+          <p class="card-text">Modern design with great performance.</p>
+          <a href="#" class="btn btn-outline-primary">Shop Now</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Card 3 -->
+    <div class="col-md-3 col-sm-6 mb-4 d-flex">
+      <div class="card product-card w-100">
+        <img src="media/images/product3.webp" class="card-img-top" alt="Product 3">
+        <div class="card-body text-center">
+          <h5 class="card-title">Product Three</h5>
+          <p class="card-text">Affordable and reliable product.</p>
+          <a href="#" class="btn btn-outline-primary">Shop Now</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Card 4 -->
+    <div class="col-md-3 col-sm-6 mb-4 d-flex">
+      <div class="card product-card w-100">
+        <img src="media/images/product4.webp" class="card-img-top" alt="Product 4">
+        <div class="card-body text-center">
+          <h5 class="card-title">Product Four</h5>
+          <p class="card-text">Premium quality for everyday needs.</p>
+          <a href="#" class="btn btn-outline-primary">Shop Now</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer id="contact" class="bg-dark text-white text-center py-3">
+  <p>&copy; 2026 ShopEase. All Rights Reserved.</p>
+  <a href="#" class="text-white mx-2"><i class="bi bi-facebook"></i></a>
+  <a href="#" class="text-white mx-2"><i class="bi bi-instagram"></i></a>
+  <a href="#" class="text-white mx-2"><i class="bi bi-twitter"></i></a>
+</footer>
+
+<!-- ================= JS ================= -->
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"></script>
+
+</body>
+</html>
